@@ -4,7 +4,7 @@ from typing import Any, Union, List
 from pret.render import stub_component
 from pret.marshal import js, make_stub_js_module, marshal_as
 
-__version__ = "10.1.0"
+__version__ = "10.1.0.post1"
 _py_package_name = "pret-markdown"
 _js_package_name = "react-markdown"
 _js_global_name = "Markdown"

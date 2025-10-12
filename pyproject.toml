@@ -36,7 +36,7 @@ path = "pret/ui/markdown/__init__.py"
 requires = ["hatchling", "jupyterlab<4.0.0"]
 build-backend = "hatchling.build"
 
-[tool.hatch.build.hooks.jupyter-builder]
+[tool.hatch.build.targets.wheel.hooks.jupyter-builder]
 dependencies = ["hatch-jupyter-builder"]
 build-function = "hatch_jupyter_builder.npm_builder"
 install-pre-commit-hook = true
@@ -44,10 +44,8 @@ optional-editable-build = true
 build-kwargs = { "build_cmd" = "build", "npm" = ["jlpm"] }
 editable-build-kwargs = { "build_cmd" = "build:dev", "npm" = ["jlpm"] }
 
-[tool.hatch.build]
-artifacts = ["pret"]
-
 [tool.hatch.build.targets.wheel]
+artifacts = ["pret"]
 packages = ["pret"]
 
 [tool.hatch.build.targets.wheel.shared-data]
