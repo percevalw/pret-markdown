@@ -1,5 +1,5 @@
 {
-  "name": "pret-markwon",
+  "name": "pret-markdown",
   "version": "5.0.0-beta.52",
   "description": "Markdown plugin for Pret",
   "main": "client/index.js",
