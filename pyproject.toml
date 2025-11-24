@@ -30,7 +30,7 @@ extend-exclude = "stubs"
 
 # ----- Build configuration -----
 [tool.hatch.version]
-path = "pret/ui/markdown/__init__.py"
+path = "pret_markdown/__init__.py"
 
 [build-system]
 requires = ["hatchling", "jupyterlab<4.0.0"]
@@ -45,8 +45,8 @@ build-kwargs = { "build_cmd" = "build", "npm" = ["jlpm"] }
 editable-build-kwargs = { "build_cmd" = "build:dev", "npm" = ["jlpm"] }
 
 [tool.hatch.build.targets.wheel]
-artifacts = ["pret"]
-packages = ["pret"]
+artifacts = ["pret_markdown", "pret"]
+packages = ["pret_markdown", "pret"]
 
 [tool.hatch.build.targets.wheel.shared-data]
-"pret/ui/markdown/js-extension" = "share/jupyter/labextensions/pret-markdown"
+"pret_markdown/js-extension" = "share/jupyter/labextensions/pret-markdown"

@@ -8,7 +8,7 @@
   "scripts": {
     "build": "jlpm clean && jupyter labextension build .",
     "build:dev": "jlpm clean && jupyter labextension build --development True .",
-    "clean": "rm -rf pret/ui/markdown/js-extension lib",
+    "clean": "rm -rf pret_markdown/js-extension lib",
     "prepare": "husky install"
   },
   "license": "Apache-2.0",
@@ -35,7 +35,7 @@
   "jupyterlab": {
     "extension": "client/plugin.ts",
     "schemaDir": "client/schema",
-    "outputDir": "pret/ui/markdown/js-extension",
+    "outputDir": "pret_markdown/js-extension",
     "webpackConfig": "./webpack.jupyter.js"
   },
   "browserslist": {

@@ -154,8 +154,8 @@ package-lock.json
 **/coverage/
 
 # Compiled JS
-pret/**/js-extension
-pret/**/js-base
+pret_markdown/js-extension
+pret_markdown/js-base
 client/**/*.js
 client/**/*.js.map
 
